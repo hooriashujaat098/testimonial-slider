@@ -44,5 +44,6 @@ function updateTestimonial() {
   }
   setTimeout(() => {
     updateTestimonial();
-  }, 10000);
+  }, 4000);
 }
+
